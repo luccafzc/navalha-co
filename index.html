@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navalha & Co. — Grooming Studio Rio de Janeiro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <div class="nav-logo">NAVALHA <span>&</span> CO.</div>
+    <ul class="nav-links">
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#clube">Clube</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#agenda">Agendar</a></li>
+    </ul>
+    <button class="nav-cta" onclick="scrollToAgenda()">Agendar agora</button>
+    <button class="nav-menu-btn" id="menuBtn" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MENU MOBILE -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#servicos" onclick="closeMenu()">Serviços</a></li>
+      <li><a href="#clube" onclick="closeMenu()">Clube</a></li>
+      <li><a href="#sobre" onclick="closeMenu()">Sobre</a></li>
+      <li><a href="#agenda" onclick="closeMenu()">Agendar</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-text">NAVALHA</div>
+    <div class="hero-content">
+      <div class="hero-tag">Rio de Janeiro · Leblon</div>
+      <h1 class="hero-titulo">
+        Grooming<br>
+        <em>de precisão</em><br>
+        para homens<br>
+        que exigem mais.
+      </h1>
+      <p class="hero-desc">
+        Corte, barba e tratamentos premium num estúdio que respeita o seu tempo — e o seu padrão.
+      </p>
+      <div class="hero-btns">
+        <button class="btn-primario" onclick="scrollToAgenda()">Reservar horário</button>
+        <a href="#servicos" class="btn-ghost">Ver serviços</a>
+      </div>
+    </div>
+    <div class="hero-lateral">
+      <div class="hero-imagem">
+        <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=800&q=80"
+             alt="Barbearia Navalha & Co."
+             onerror="this.parentElement.classList.add('sem-foto')">
+        <div class="hero-badge">
+          <span class="badge-num">+800</span>
+          <span class="badge-texto">clientes ativos</span>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">8</span>
+          <span class="stat-label">anos de mercado</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">4</span>
+          <span class="stat-label">barbeiros especialistas</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">4.9</span>
+          <span class="stat-label">nota no Google</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="servicos" id="servicos">
+    <div class="servicos-header">
+      <div class="secao-tag">O que fazemos</div>
+      <h2 class="secao-titulo">Serviços</h2>
+    </div>
+    <div class="servicos-grid">
+      <div class="servico-card" data-index="0">
+        <div class="servico-num">01</div>
+        <div class="servico-info">
+          <h3 class="servico-nome">Corte clássico</h3>
+          <p class="servico-desc">Técnica tradicional com tesoura e máquina. Inclui lavagem, finalização e produto.</p>
+          <div class="servico-rodape">
+            <span class="servico-tempo">45 min</span>
+            <span class="servico-preco">R$ 85</span>
+          </div>
+        </div>
+      </div>
+      <div class="servico-card" data-index="1">
+        <div class="servico-num">02</div>
+        <div class="servico-info">
+          <h3 class="servico-nome">Barba com navalha</h3>
+          <p class="servico-desc">Aparagem, modelagem e acabamento com navalha quente. Toalha quente e óleo pós-barba inclusos.</p>
+          <div class="servico-rodape">
+            <span class="servico-tempo">40 min</span>
+            <span class="servico-preco">R$ 70</span>
+          </div>
+        </div>
+      </div>
+      <div class="servico-card" data-index="2">
+        <div class="servico-num">03</div>
+        <div class="servico-info">
+          <h3 class="servico-nome">Combo completo</h3>
+          <p class="servico-desc">Corte + barba com navalha + hidratação capilar. O pacote preferido dos clientes do clube.</p>
+          <div class="servico-rodape">
+            <span class="servico-tempo">80 min</span>
+            <span class="servico-preco">R$ 140</span>
+          </div>
+        </div>
+      </div>
+      <div class="servico-card" data-index="3">
+        <div class="servico-num">04</div>
+        <div class="servico-info">
+          <h3 class="servico-nome">Hidratação capilar</h3>
+          <p class="servico-desc">Tratamento profundo com máscara termoativa. Ideal para quem sofre com frizz e ressecamento.</p>
+          <div class="servico-rodape">
+            <span class="servico-tempo">30 min</span>
+            <span class="servico-preco">R$ 60</span>
+          </div>
+        </div>
+      </div>
+      <div class="servico-card" data-index="4">
+        <div class="servico-num">05</div>
+        <div class="servico-info">
+          <h3 class="servico-nome">Sobrancelha masculina</h3>
+          <p class="servico-desc">Design e acabamento natural. Sem exageros — só o necessário para um visual mais cuidado.</p>
+          <div class="servico-rodape">
+            <span class="servico-tempo">20 min</span>
+            <span class="servico-preco">R$ 40</span>
+          </div>
+        </div>
+      </div>
+      <div class="servico-card" data-index="5">
+        <div class="servico-num">06</div>
+        <div class="servico-info">
+          <h3 class="servico-nome">Pigmentação de barba</h3>
+          <p class="servico-desc">Cobertura natural de fios brancos ou ralos. Resultado discreto que dura até 3 semanas.</p>
+          <div class="servico-rodape">
+            <span class="servico-tempo">50 min</span>
+            <span class="servico-preco">R$ 110</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLUBE -->
+  <section class="clube" id="clube">
+    <div class="clube-conteudo">
+      <div class="secao-tag light">Exclusivo</div>
+      <h2 class="secao-titulo light">Clube Navalha</h2>
+      <p class="clube-desc">
+        Assinatura mensal para quem não abre mão de estar sempre no ponto. Prioridade na agenda, desconto em todos os serviços e produto de boas-vindas todo mês.
+      </p>
+      <div class="clube-planos">
+        <div class="plano">
+          <div class="plano-nome">Essential</div>
+          <div class="plano-preco">R$ 199<span>/mês</span></div>
+          <ul class="plano-items">
+            <li>2 cortes por mês</li>
+            <li>10% off em serviços avulsos</li>
+            <li>Agendamento prioritário</li>
+            <li>Produto de boas-vindas</li>
+          </ul>
+          <button class="plano-btn" onclick="scrollToAgenda()">Assinar</button>
+        </div>
+        <div class="plano plano-destaque">
+          <div class="plano-tag">Mais popular</div>
+          <div class="plano-nome">Premium</div>
+          <div class="plano-preco">R$ 349<span>/mês</span></div>
+          <ul class="plano-items">
+            <li>Cortes ilimitados</li>
+            <li>1 barba com navalha/mês</li>
+            <li>20% off em serviços avulsos</li>
+            <li>Agendamento VIP (sem fila)</li>
+            <li>Kit grooming mensal</li>
+          </ul>
+          <button class="plano-btn plano-btn-destaque" onclick="scrollToAgenda()">Assinar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="sobre" id="sobre">
+    <div class="sobre-imagem">
+      <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=800&q=80"
+           alt="Barbeiro Navalha & Co."
+           onerror="this.parentElement.classList.add('sem-foto')">
+    </div>
+    <div class="sobre-conteudo">
+      <div class="secao-tag">Nossa história</div>
+      <h2 class="secao-titulo">Oito anos<br>de navalha afiada</h2>
+      <p class="sobre-texto">
+        A Navalha & Co. nasceu em 2016 quando Rafael Moura voltou de uma temporada em Londres com uma certeza: o Rio precisava de uma barbearia que levasse o grooming masculino a sério.
+      </p>
+      <p class="sobre-texto">
+        Nosso estúdio no Leblon foi projetado para ser o oposto de uma barbearia de shopping — íntimo, preciso e sem pressa. Cada barbeiro passou por treinamento especializado e atende no máximo 6 clientes por dia.
+      </p>
+      <div class="sobre-destaques">
+        <div class="destaque">
+          <div class="destaque-titulo">Formação</div>
+          <div class="destaque-desc">Todos os barbeiros com certificação internacional (UK Barbering Association)</div>
+        </div>
+        <div class="destaque">
+          <div class="destaque-titulo">Produtos</div>
+          <div class="destaque-desc">Linha exclusiva Navalha & Co. e parceria com American Crew e Uppercut</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="depoimentos">
+    <div class="secao-tag" style="text-align:center;justify-content:center">O que dizem</div>
+    <h2 class="secao-titulo" style="text-align:center">Clientes</h2>
+    <div class="depoimentos-grid">
+      <div class="depoimento">
+        <div class="depoimento-estrelas">★★★★★</div>
+        <p class="depoimento-texto">"Melhor barbearia do Rio, sem exagero. Agendo toda semana e nunca precisei esperar. O combo completo é obrigatório."</p>
+        <div class="depoimento-autor">
+          <div class="autor-iniciais">FM</div>
+          <div>
+            <div class="autor-nome">Felipe Menezes</div>
+            <div class="autor-cargo">Sócio-diretor · membro Premium há 3 anos</div>
+          </div>
+        </div>
+      </div>
+      <div class="depoimento">
+        <div class="depoimento-estrelas">★★★★★</div>
+        <p class="depoimento-texto">"Fui por indicação e nunca mais fui em outro lugar. O Rafael tem uma habilidade absurda com barba. Vale cada centavo."</p>
+        <div class="depoimento-autor">
+          <div class="autor-iniciais">GS</div>
+          <div>
+            <div class="autor-nome">Gustavo Saraiva</div>
+            <div class="autor-cargo">Advogado · cliente desde 2019</div>
+          </div>
+        </div>
+      </div>
+      <div class="depoimento">
+        <div class="depoimento-estrelas">★★★★★</div>
+        <p class="depoimento-texto">"Ambiente impecável, atendimento pontual e resultado sempre perfeito. É o tipo de lugar que você recomenda sem hesitar."</p>
+        <div class="depoimento-autor">
+          <div class="autor-iniciais">RC</div>
+          <div>
+            <div class="autor-nome">Rodrigo Câmara</div>
+            <div class="autor-cargo">Arquiteto · membro Essential há 2 anos</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AGENDA -->
+  <section class="agenda" id="agenda">
+    <div class="agenda-info">
+      <div class="secao-tag">Reservas</div>
+      <h2 class="secao-titulo light">Agende seu<br>horário</h2>
+      <p class="agenda-desc">
+        Atendemos de segunda a sábado. Pontualidade é um dos nossos valores — e esperamos o mesmo dos nossos clientes.
+      </p>
+      <div class="agenda-contato">
+        <div class="contato-item">
+          <span class="contato-label">Endereço</span>
+          <span class="contato-valor">Rua Dias Ferreira, 417 — Leblon, Rio de Janeiro</span>
+        </div>
+        <div class="contato-item">
+          <span class="contato-label">Horários</span>
+          <span class="contato-valor">Seg a Sex · 9h–20h &nbsp;|&nbsp; Sáb · 9h–18h</span>
+        </div>
+        <div class="contato-item">
+          <span class="contato-label">WhatsApp</span>
+          <span class="contato-valor">(21) 99734-5580</span>
+        </div>
+      </div>
+    </div>
+    <div class="agenda-form-wrap">
+      <form class="agenda-form" id="agendaForm">
+        <div class="form-row">
+          <div class="form-grupo">
+            <label class="form-label">Nome completo</label>
+            <input class="form-input" type="text" placeholder="Rafael Moura" required>
+          </div>
+          <div class="form-grupo">
+            <label class="form-label">Telefone</label>
+            <input class="form-input" type="tel" placeholder="(21) 99999-0000" required>
+          </div>
+        </div>
+        <div class="form-grupo">
+          <label class="form-label">Serviço</label>
+          <select class="form-select" required>
+            <option value="">Selecione um serviço</option>
+            <option>Corte clássico — R$ 85</option>
+            <option>Barba com navalha — R$ 70</option>
+            <option>Combo completo — R$ 140</option>
+            <option>Hidratação capilar — R$ 60</option>
+            <option>Sobrancelha masculina — R$ 40</option>
+            <option>Pigmentação de barba — R$ 110</option>
+            <option>Clube Essential — R$ 199/mês</option>
+            <option>Clube Premium — R$ 349/mês</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-grupo">
+            <label class="form-label">Data preferida</label>
+            <input class="form-input" type="date" required>
+          </div>
+          <div class="form-grupo">
+            <label class="form-label">Horário preferido</label>
+            <select class="form-select" required>
+              <option value="">Selecione</option>
+              <option>09:00</option>
+              <option>10:00</option>
+              <option>11:00</option>
+              <option>13:00</option>
+              <option>14:00</option>
+              <option>15:00</option>
+              <option>16:00</option>
+              <option>17:00</option>
+              <option>18:00</option>
+              <option>19:00</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-grupo">
+          <label class="form-label">Observações (opcional)</label>
+          <textarea class="form-textarea" placeholder="Ex: primeira vez, quero manter o estilo atual..."></textarea>
+        </div>
+        <button type="submit" class="form-btn">Confirmar agendamento</button>
+        <div class="form-sucesso" id="formSucesso">
+          Agendamento recebido! Entraremos em contato para confirmar.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">NAVALHA <span>&</span> CO.</div>
+    <div class="footer-meio">
+      <p>Rua Dias Ferreira, 417 — Leblon, RJ</p>
+      <p>© 2024 Navalha & Co. Todos os direitos reservados.</p>
+    </div>
+    <div class="footer-links">
+      <a href="#">Instagram</a>
+      <a href="#">WhatsApp</a>
+      <a href="#">Google Maps</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
